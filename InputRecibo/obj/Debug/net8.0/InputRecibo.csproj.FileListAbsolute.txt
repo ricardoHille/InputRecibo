@@ -1,0 +1,14 @@
+C:\Users\ricardoh\source\repos\InputRecibo\InputRecibo\bin\Debug\net8.0\InputRecibo.exe
+C:\Users\ricardoh\source\repos\InputRecibo\InputRecibo\bin\Debug\net8.0\InputRecibo.deps.json
+C:\Users\ricardoh\source\repos\InputRecibo\InputRecibo\bin\Debug\net8.0\InputRecibo.runtimeconfig.json
+C:\Users\ricardoh\source\repos\InputRecibo\InputRecibo\bin\Debug\net8.0\InputRecibo.dll
+C:\Users\ricardoh\source\repos\InputRecibo\InputRecibo\bin\Debug\net8.0\InputRecibo.pdb
+C:\Users\ricardoh\source\repos\InputRecibo\InputRecibo\obj\Debug\net8.0\InputRecibo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ricardoh\source\repos\InputRecibo\InputRecibo\obj\Debug\net8.0\InputRecibo.AssemblyInfoInputs.cache
+C:\Users\ricardoh\source\repos\InputRecibo\InputRecibo\obj\Debug\net8.0\InputRecibo.AssemblyInfo.cs
+C:\Users\ricardoh\source\repos\InputRecibo\InputRecibo\obj\Debug\net8.0\InputRecibo.csproj.CoreCompileInputs.cache
+C:\Users\ricardoh\source\repos\InputRecibo\InputRecibo\obj\Debug\net8.0\InputRecibo.dll
+C:\Users\ricardoh\source\repos\InputRecibo\InputRecibo\obj\Debug\net8.0\refint\InputRecibo.dll
+C:\Users\ricardoh\source\repos\InputRecibo\InputRecibo\obj\Debug\net8.0\InputRecibo.pdb
+C:\Users\ricardoh\source\repos\InputRecibo\InputRecibo\obj\Debug\net8.0\InputRecibo.genruntimeconfig.cache
+C:\Users\ricardoh\source\repos\InputRecibo\InputRecibo\obj\Debug\net8.0\ref\InputRecibo.dll
